@@ -1,3 +1,4 @@
-Extra marktips.py information:
 
+* Script documentation:
+  * [[marktips.py usage]]
 * [[Version history]]
