@@ -34,7 +34,7 @@ When the script is finished running, it will print a json object to the screen w
     "parameters": dictionary with run parameters
         # should always include:
         "username": username running the script
-        "time": time stamp when script was started, in format '2019-09-09 10:38:32'
+        "time": time stamp when script output was written, in format '2019-09-09 10:38:32'
 
         # may include, when successful:
         "todo-username": username that the to do items were assigned to
