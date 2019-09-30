@@ -37,6 +37,7 @@ When the script is finished running, it will print a json object to the screen w
             "body ID": the ID of the body
             "RoI": the RoI where the to do items were placed
             "excluded RoI": the RoI where to do items were not allowed to be placed
+            "count": number of to do items found with this set of run parameters
         }
     ]
     }
