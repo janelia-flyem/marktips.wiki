@@ -1,4 +1,10 @@
 v0.3 (in development):
+* Added run parameters to output json
+* Added --show-progress to enable progress bar
+* To do item now has "tip detector" action and tag
+* RoI exclusion added
+* Better error handling and input validation
+* Added marktipshistory.py script, which generates a report of previous marktips runs on a given body
 
 v0.2 (August 9, 2019): 
 * don't overwrite existing to do items
