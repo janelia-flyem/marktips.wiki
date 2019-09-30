@@ -1,6 +1,6 @@
 v0.3 (in development):
 * Added run parameters to output json
-* Added --show-progress to enable progress bar
+* Added `--show-progress` to enable progress bar
 * To do item now has "tip detector" action and tag
 * RoI exclusion added
 * Better error handling and input validation
