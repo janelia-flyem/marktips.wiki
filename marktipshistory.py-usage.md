@@ -42,3 +42,5 @@ When the script is finished running, it will print a json object to the screen w
     ]
     }
 ```
+
+This script expects that the to do items are in the form placed by marktips.py ([[example here|Example to do item]]).  
