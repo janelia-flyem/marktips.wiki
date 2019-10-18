@@ -52,3 +52,5 @@ When the script is finished running, it will print a json object to the screen w
     "nplaced": number of to do items placed; if nplaced < nlocations, it indicates that some locations already had to do items (which were not replaced), or some items were not placed due to RoI restrictions
     }
 ```
+
+The to do items placed look like [[this example|Example to do item]].
