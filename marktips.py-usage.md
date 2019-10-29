@@ -16,6 +16,7 @@ optional flags:
 --roi (RoI name) discards any found tips that are not within the input DVID RoI
 --excluded-roi (RoI name) discards any found tips that are within the input DVID RoI
     NOTE: Be careful if using both RoI options together!  It's possible to exclude all tips.
+--indexing: allowed = "none", "random"; if not "none", will add a property "tip qc index" to each to do; for "random", indices are random integers
 --show-progress enables display of a progress bar while tips are detected (in stderr); as a side-effect, other warnings will also be shown
 --save-parameters causes script run parameters to be added as a property on each to do item placed; the property contains a jsonstring of the "paraemters" dictionary described below
 --username (username) assigns the to do items to the input username rather than the user running the script
@@ -41,6 +42,7 @@ When the script is finished running, it will print a json object to the screen w
         "body ID": the ID of the body
         "RoI": the RoI where the to do items were placed
         "excluded RoI": the RoI where to do items were not allowed to be placed
+        "indexing": the indexing mode
 
     "tfind": time in seconds taken to find tips
     "tplace": time in seconds to place to do items
