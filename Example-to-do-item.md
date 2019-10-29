@@ -1,4 +1,4 @@
-This is an example of a to do item placed by marktips.py, in the JSON form it would be stored in a DVID key-value instance:
+This is an example of a to do item placed by marktips.py (as of v0.3), in the JSON form it would be stored in a DVID key-value instance:
 
 ```{'Kind': 'Note',
  'Pos': [5972, 25418, 23530],
