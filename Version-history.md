@@ -1,4 +1,7 @@
-v0.3 (in development):
+v0.3.1 (October 29, 2019)
+* Added `--indexing` to control addition of "tip qc index" property
+
+v0.3 (September 27, 2019):
 * Added run parameters to output json
 * Added `--show-progress` to enable progress bar
 * To do item now has "tip detector" action and tag
